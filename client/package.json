@@ -10,7 +10,7 @@
     "@chakra-ui/react": "^1.6.10",
     "@emotion/react": "^11",
     "@emotion/styled": "^11",
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "framer-motion": "^4",
     "react": "^17.0.0",
     "react-dom": "^17.0.0"
